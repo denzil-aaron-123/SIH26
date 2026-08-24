@@ -1,2 +1,2 @@
 # SIH26
-repo for iternal hackathon.
+Repository for the internal hackathon.
