@@ -30,3 +30,13 @@ CSI Windows
 Number of Windows ×
 Window Size ×
 Number of Subcarriers
+
+
+
+| Item        | Description                                       |
+| ----------- | ------------------------------------------------- |
+| **Input**   | Continuous filtered CSI                           |
+| **Process** | Divide packets into fixed-size windows            |
+| **Example** | 10 packets per window                             |
+| **Output**  | CSI windows                                       |
+| **Purpose** | Convert continuous CSI into individual ML samples |
