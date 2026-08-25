@@ -23,3 +23,12 @@ Output:
 Amplitude Matrix
 
 Packets × Subcarriers
+
+
+| Item        | Description                                       |
+| ----------- | ------------------------------------------------- |
+| **Input**   | Complex CSI                                       |
+| **Process** | Calculate magnitude using `√(Real² + Imaginary²)` |
+| **Library** | NumPy                                             |
+| **Output**  | Amplitude matrix                                  |
+| **Purpose** | Represent the strength of each CSI subcarrier     |
