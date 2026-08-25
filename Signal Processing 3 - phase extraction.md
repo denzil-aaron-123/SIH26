@@ -19,3 +19,12 @@ Output:
 Phase Matrix
 
 Packets × Subcarriers
+
+
+| Item        | Description                                    |
+| ----------- | ---------------------------------------------- |
+| **Input**   | Complex CSI                                    |
+| **Process** | Calculate phase using `atan2(Imaginary, Real)` |
+| **Library** | NumPy                                          |
+| **Output**  | Raw phase matrix                               |
+| **Purpose** | Capture phase information of each subcarrier   |
