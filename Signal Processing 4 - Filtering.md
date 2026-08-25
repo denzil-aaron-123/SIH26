@@ -20,3 +20,13 @@ Amplitude + Phase signals
 Output:
 
 Cleaned / filtered CSI signals
+
+
+| Item        | Description                             |
+| ----------- | --------------------------------------- |
+| **Input**   | Amplitude and corrected phase           |
+| **Process** | Remove high-frequency noise             |
+| **Method**  | Butterworth low-pass filter             |
+| **Library** | SciPy                                   |
+| **Output**  | Filtered amplitude and phase            |
+| **Purpose** | Produce cleaner CSI signals for sensing |
