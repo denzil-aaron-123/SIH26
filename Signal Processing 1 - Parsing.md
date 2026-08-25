@@ -19,3 +19,12 @@ Output:
 Structured CSI array
 
 Packets × Subcarriers × Antennas
+
+
+| Item            | Description                                              |
+| --------------- | -------------------------------------------------------- |
+| **Input**       | Raw CSI records                                          |
+| **Process**     | Extract CSI fields and organize Real/Imaginary values    |
+| **Data Format** | Complex CSI values                                       |
+| **Output**      | Structured CSI array                                     |
+| **Purpose**     | Convert raw device data into a format Python can process |
